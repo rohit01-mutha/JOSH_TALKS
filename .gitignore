@@ -1,0 +1,21 @@
+# Model checkpoints / downloaded audio caches (large)
+whisper-small-hindi/
+**/whisper-small-hindi/
+audio_cache/
+**/audio_cache/
+**/audio/
+**/transcripts/
+
+# NumPy arrays / media artifacts (not needed in repo)
+*.npy
+*.mp3
+*.wav
+
+# Keep GCS transcript index, but exclude other cached downloads
+**/hindi_asr_data/
+!hindi_asr_data/transcription_index.json
+
+# OS junk
+.DS_Store
+Thumbs.db
+

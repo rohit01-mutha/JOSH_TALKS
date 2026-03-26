@@ -1,0 +1,5 @@
+Total words: 177508
+Correct: 145725
+Incorrect: 31783
+
+Confidence (correct): high=10906 medium=134728 low=91

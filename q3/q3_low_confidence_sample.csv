@@ -1,0 +1,51 @@
+﻿word,label,confidence,reason
+हूंएक्स्पीरीअन्स,correct_spelling,low,Long Devanagari word — no error signals but complex morphology
+"10,001,000",incorrect_spelling,low,Does not match any known correct pattern
+"2021,",incorrect_spelling,low,Does not match any known correct pattern
+",20",incorrect_spelling,low,Does not match any known correct pattern
+2.5,incorrect_spelling,low,Does not match any known correct pattern
+1:30,incorrect_spelling,low,Does not match any known correct pattern
+2013-14,incorrect_spelling,low,Does not match any known correct pattern
+१०००ऐसा,incorrect_spelling,low,Does not match any known correct pattern
+कवीनामुपमश्रवस्तमम्,correct_spelling,low,Long Devanagari word — no error signals but complex morphology
+__,incorrect_spelling,low,Does not match any known correct pattern
+"2003,",incorrect_spelling,low,Does not match any known correct pattern
+28-29,incorrect_spelling,low,Does not match any known correct pattern
+फोर1,incorrect_spelling,low,Does not match any known correct pattern
+प्रियारिप्रायोरिटी,correct_spelling,low,Long Devanagari word — no error signals but complex morphology
+ट्रांस्क्रिप्शिप्शिन,correct_spelling,low,Long Devanagari word — no error signals but complex morphology
+डब्ल्यू_डब्ल्यू_एफ,correct_spelling,low,Long Devanagari word — no error signals but complex morphology
+95संभावना,incorrect_spelling,low,Does not match any known correct pattern
+लिए3,incorrect_spelling,low,Does not match any known correct pattern
+परसेंटकॉंट्रिब्यूट,correct_spelling,low,Long Devanagari word — no error signals but complex morphology
+",3",incorrect_spelling,low,Does not match any known correct pattern
+माइक्रोओर्जिनिज्म,correct_spelling,low,Long Devanagari word — no error signals but complex morphology
+6:00,incorrect_spelling,low,Does not match any known correct pattern
+"100,",incorrect_spelling,low,Does not match any known correct pattern
+सङ्गोऽस्त्वकर्मण,correct_spelling,low,Long Devanagari word — no error signals but complex morphology
+मैंने2,incorrect_spelling,low,Does not match any known correct pattern
+99लड़कियों,incorrect_spelling,low,Does not match any known correct pattern
+2ओ,incorrect_spelling,low,Does not match any known correct pattern
+2000-2001,incorrect_spelling,low,Does not match any known correct pattern
+"5,000",incorrect_spelling,low,Does not match any known correct pattern
+___,incorrect_spelling,low,Does not match any known correct pattern
+ड्रीम11,incorrect_spelling,low,Does not match any known correct pattern
+7-8,incorrect_spelling,low,Does not match any known correct pattern
+12वी,incorrect_spelling,low,Does not match any known correct pattern
+आया१,incorrect_spelling,low,Does not match any known correct pattern
+2017।,incorrect_spelling,low,Does not match any known correct pattern
+10-12,incorrect_spelling,low,Does not match any known correct pattern
+इतनाक्रिटिकक्रिटिकली,correct_spelling,low,Long Devanagari word — no error signals but complex morphology
+5.4,incorrect_spelling,low,Does not match any known correct pattern
+"10,15",incorrect_spelling,low,Does not match any known correct pattern
+ब3च्चे,incorrect_spelling,low,Does not match any known correct pattern
+0बहुत,incorrect_spelling,low,Does not match any known correct pattern
+रिस्पॉन्सिबिलिटी,correct_spelling,low,Long Devanagari word — no error signals but complex morphology
+"65,000",incorrect_spelling,low,Does not match any known correct pattern
+10-11,incorrect_spelling,low,Does not match any known correct pattern
+1-8,incorrect_spelling,low,Does not match any known correct pattern
+एन_सी_सी_एन_एस_एस,correct_spelling,low,Long Devanagari word — no error signals but complex morphology
+रिस्पॉन्ससीबीलिटी,correct_spelling,low,Long Devanagari word — no error signals but complex morphology
+"40,000",incorrect_spelling,low,Does not match any known correct pattern
+बायोटेक्नोलॉजीकल,correct_spelling,low,Long Devanagari word — no error signals but complex morphology
+अन्डर्स्टैन्डिंग,correct_spelling,low,Long Devanagari word — no error signals but complex morphology
