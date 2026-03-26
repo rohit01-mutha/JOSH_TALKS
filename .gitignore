@@ -11,9 +11,10 @@ audio_cache/
 *.mp3
 *.wav
 
-# Keep GCS transcript index, but exclude other cached downloads
-**/hindi_asr_data/
-!hindi_asr_data/transcription_index.json
+# Keep the precomputed GCS transcript index JSON, but exclude other cached downloads.
+# (These are typically large and unnecessary for the repo.)
+**/hindi_asr_data/audio/
+**/hindi_asr_data/transcripts/
 
 # OS junk
 .DS_Store
